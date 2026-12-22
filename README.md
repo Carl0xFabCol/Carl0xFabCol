@@ -2,7 +2,7 @@
 
 I've used DeFi protocols since 2021. Now I build Ethereum apps, from the contracts that settle trades to the interfaces people use to sign them.
 
-Based in Spain · Open to junior Web3 roles · [LinkedIn](https://www.linkedin.com/in/carlosfabregat/)
+Based in Spain · Open to Web3 roles · [LinkedIn](https://www.linkedin.com/in/carlosfabregat/)
 
 ## Hypermarket
 
